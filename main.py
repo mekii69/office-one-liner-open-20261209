@@ -9,8 +9,8 @@ from pathlib import Path
 
 JOKE = (
     "My manager said I need more visibility to get promoted, "
-    "so now I stand directly behind him on video calls and wave "
-    "whenever he presents my spreadsheet."
+    "so now I stand right behind him on video calls and wave "
+    "whenever he presents my spreadsheet as his own work."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
